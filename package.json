@@ -1,0 +1,13 @@
+{
+  "name": "echobound-last-signal",
+  "version": "1.0.0",
+  "description": "ECHOBOUND: The Last Signal — playable vertical slice (original 3D action-adventure).",
+  "type": "commonjs",
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --format=esm --outfile=dist/app.js && cp src/index.html dist/index.html",
+    "start": "node server.js",
+    "qa": "node qa/harness.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "esbuild": "^0.24.2", "three": "^0.180.0", "playwright-core": "^1.49.1" }
+}
